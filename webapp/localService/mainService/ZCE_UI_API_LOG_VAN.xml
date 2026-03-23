@@ -110,6 +110,8 @@
                         <PropertyPath>PORTAL_ID</PropertyPath>
                         <PropertyPath>CREATION_DATE</PropertyPath>
                         <PropertyPath>PROCESS_NAME</PropertyPath>
+                        <PropertyPath>CREATED_BY</PropertyPath>
+                        <PropertyPath>FAILURE_REASON</PropertyPath>
                     </Collection>
                 </Annotation>
             </Annotations>

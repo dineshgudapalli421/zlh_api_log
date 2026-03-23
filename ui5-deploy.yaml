@@ -20,6 +20,6 @@ builder:
           name: ZLH_API_LOG
           description: API Log
           package: ZFIORI
-          transport: SDVK914309
+          transport: SDVK914610
         exclude:
           - /test/
